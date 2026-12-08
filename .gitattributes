@@ -1,0 +1,2 @@
+# Keep upstream RST snapshots byte-for-byte for source hash verification.
+/sources/*.rst -text

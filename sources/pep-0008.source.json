@@ -1,0 +1,29 @@
+{
+  "pep": 8,
+  "title": "Style Guide for Python Code",
+  "authors": [
+    "Guido van Rossum <guido@python.org>",
+    "Barry Warsaw <barry@python.org>",
+    "Alyssa Coghlan <ncoghlan@gmail.com>"
+  ],
+  "status": "Active",
+  "type": "Process",
+  "created": "2001-07-05",
+  "post_history": [
+    "2001-07-05",
+    "2013-08-01"
+  ],
+  "source_url": "https://peps.python.org/pep-0008/",
+  "repository": "https://github.com/python/peps",
+  "source_path": "peps/pep-0008.rst",
+  "commit": "11c90dd248b4d144a8ded297c40d14685087730f",
+  "permalink": "https://github.com/python/peps/blob/11c90dd248b4d144a8ded297c40d14685087730f/peps/pep-0008.rst",
+  "git_blob": "d14c9e97b120daecadcd4afe742af69ddc07a34c",
+  "snapshot_path": "sources/pep-0008.rst",
+  "sha256": "6028935c6cb2c674d5f4d512c7ba6ce2923713b1c47ce1a78adc690db817fc5d",
+  "source_license": "Public Domain",
+  "source_copyright_notice": "This document has been placed in the public domain.",
+  "translation_license": "CC0-1.0",
+  "translation_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified_on": "2026-12-08"
+}

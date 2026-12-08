@@ -1,1 +1,14 @@
-/codex
+# Local translation workspace
+/codex/
+/retrospectives/
+/reviews/
+
+# Local Python environment and bytecode from document checks
+/.venv/
+__pycache__/
+*.pyc
+
+# File manager metadata
+Thumbs.db
+Desktop.ini
+.DS_Store
