@@ -1,0 +1,42 @@
+{
+  "pep": 1,
+  "title": "PEP Purpose and Guidelines",
+  "authors": [
+    "Barry Warsaw",
+    "Jeremy Hylton",
+    "David Goodger",
+    "Alyssa Coghlan"
+  ],
+  "status": "Active",
+  "type": "Process",
+  "created": "2000-06-13",
+  "post_history": [
+    "2001-03-21",
+    "2002-07-29",
+    "2003-05-03",
+    "2012-05-05",
+    "2013-04-07"
+  ],
+  "source_url": "https://peps.python.org/pep-0001/",
+  "repository": "https://github.com/python/peps",
+  "source_path": "peps/pep-0001.rst",
+  "commit": "627d51359373eac23c1d9af4fa1b486a4242b95d",
+  "permalink": "https://github.com/python/peps/blob/627d51359373eac23c1d9af4fa1b486a4242b95d/peps/pep-0001.rst",
+  "git_blob": "596f68e19abf6eae6626930e56e8784918f4cc83",
+  "snapshot_path": "sources/pep-0001.rst",
+  "sha256": "7f94574b563a9e3f59c25fe225e0b04d695cb82ad28e83256b76418f8b457adb",
+  "assets": [
+    {
+      "source_path": "peps/pep-0001/process_flow.svg",
+      "permalink": "https://github.com/python/peps/blob/627d51359373eac23c1d9af4fa1b486a4242b95d/peps/pep-0001/process_flow.svg",
+      "git_blob": "2f9a3b95004b8ab8f99cf83deadeb01ed7fdeb94",
+      "snapshot_path": "sources/pep-0001/process_flow.svg",
+      "sha256": "dd445b46d6cac1b9ae257013fac15d90fd8ca6483dc3f5e5ce5b9f48596fd10b"
+    }
+  ],
+  "source_license": "Public Domain or CC0-1.0, whichever is more permissive",
+  "source_copyright_notice": "This document is placed in the public domain or under the CC0-1.0-Universal license, whichever is more permissive.",
+  "translation_license": "CC0-1.0",
+  "translation_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified_on": "2026-12-14"
+}

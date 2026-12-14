@@ -1,2 +1,3 @@
-# Keep upstream RST snapshots byte-for-byte for source hash verification.
+# Keep upstream snapshots byte-for-byte for source hash verification.
 /sources/*.rst -text
+/sources/**/*.svg -text
