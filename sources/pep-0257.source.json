@@ -1,0 +1,28 @@
+{
+  "pep": 257,
+  "title": "Docstring Conventions",
+  "authors": [
+    "David Goodger <goodger@python.org>",
+    "Guido van Rossum <guido@python.org>"
+  ],
+  "discussions_to": "doc-sig@python.org",
+  "status": "Active",
+  "type": "Informational",
+  "created": "2001-05-29",
+  "post_history": [
+    "2001-06-13"
+  ],
+  "source_url": "https://peps.python.org/pep-0257/",
+  "repository": "https://github.com/python/peps",
+  "source_path": "peps/pep-0257.rst",
+  "commit": "627d51359373eac23c1d9af4fa1b486a4242b95d",
+  "permalink": "https://github.com/python/peps/blob/627d51359373eac23c1d9af4fa1b486a4242b95d/peps/pep-0257.rst",
+  "git_blob": "9ef667588c3d57b35eb4eb32642b7e7acc6815c3",
+  "snapshot_path": "sources/pep-0257.rst",
+  "sha256": "7db41c5aaea3bfde0463307c72b38d735dc604491cadd059d7f9fe94b8142c0e",
+  "source_license": "Public Domain",
+  "source_copyright_notice": "This document has been placed in the public domain.",
+  "translation_license": "CC0-1.0",
+  "translation_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified_on": "2026-12-14"
+}
