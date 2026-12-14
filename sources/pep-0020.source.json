@@ -1,0 +1,26 @@
+{
+  "pep": 20,
+  "title": "The Zen of Python",
+  "authors": [
+    "Tim Peters <tim.peters@gmail.com>"
+  ],
+  "status": "Active",
+  "type": "Informational",
+  "created": "2004-08-19",
+  "post_history": [
+    "2004-08-22"
+  ],
+  "source_url": "https://peps.python.org/pep-0020/",
+  "repository": "https://github.com/python/peps",
+  "source_path": "peps/pep-0020.rst",
+  "commit": "8cc5cd3069e7ee7c709a993379d3b46e941f830a",
+  "permalink": "https://github.com/python/peps/blob/8cc5cd3069e7ee7c709a993379d3b46e941f830a/peps/pep-0020.rst",
+  "git_blob": "5e0543dcfa2d156367d96799967241aedf589919",
+  "snapshot_path": "sources/pep-0020.rst",
+  "sha256": "742999637cc96eef52e8148fdf65a6065a0953daee92bb48b8c739efcf6def07",
+  "source_license": "Public Domain",
+  "source_copyright_notice": "This document has been placed in the public domain.",
+  "translation_license": "CC0-1.0",
+  "translation_license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+  "verified_on": "2026-12-09"
+}
